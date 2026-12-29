@@ -149,7 +149,7 @@ python3 run_screening_llm.py --n 24 --seed 42
 ## Conclusão
 
 <p align="justify">
-O pipeline <strong>p115-simulation</strong> demonstrou na prática como a avaliação automatizada com clientes sintéticos e <em>LLM-as-a-Judge</em> permite identificar e corrigir falhas de fluxo e segurança antes de expor usuários reais em um teste A/B. A combinação de <strong>log ordenado de ferramentas</strong>, <strong>amostragem estratificada por persona</strong> e <strong>validação de pré-condições no mock</strong> tornou o screening reproduzível e facilitou o diagnóstico dos principais gargalos, como a emissão de segunda via sem confirmação de endereço e transferências humanas prematuras.
+O pipeline  demonstrou na prática como a avaliação automatizada com clientes sintéticos e <em>LLM-as-a-Judge</em> permite identificar e corrigir falhas de fluxo e segurança antes de expor usuários reais em um teste A/B. A combinação de <strong>log ordenado de ferramentas</strong>, <strong>amostragem estratificada por persona</strong> e <strong>validação de pré-condições no mock</strong> tornou o screening reproduzível e facilitou o diagnóstico dos principais gargalos, como a emissão de segunda via sem confirmação de endereço e transferências humanas prematuras.
 </p>
 
 <p align="justify">
